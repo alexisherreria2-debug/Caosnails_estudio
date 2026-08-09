@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-
-<html lang="en"><head>
+<html lang="es">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>CaosNails - Salón de Uñas en Carmona</title>
+<meta name="description" content="CaosNails, salón de manicura, pedicura, cejas y pestañas en Carmona (Sevilla). Reserva tu cita online."/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -102,18 +102,25 @@
 <style>
         body { scroll-behavior: smooth; }
         .ambient-shadow { box-shadow: 0 4px 30px rgba(16, 102, 105, 0.04); }
+        .service-row:last-child { border-bottom: none; }
     </style>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+
+<!-- ====== CONFIGURACIÓN RÁPIDA ======
+     Cambia aquí el enlace de Booksy cuando lo tengas y se actualizará en toda la web.
+-->
+<a id="booksy-config" href="#" style="display:none"></a>
+
 <!-- HEADER -->
 <header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-secondary/20 dark:border-outline-variant shadow-sm transition-all duration-300" id="main-header">
 <div class="flex justify-between items-center px-8 py-4 max-w-container-max mx-auto">
-<a class="flex items-center gap-2" href="#">
+<a class="flex items-center gap-2" href="#inicio">
 <img alt="CaosNails Logo" class="h-10 w-auto rounded-DEFAULT" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIgMQrqMuHomCtHNiP0iP1Uin1sOu5Q5ieOIKNoQYKNin4CuKM8gH0i9UAx_JVLNX-LDbv7hwwCmYI9uGjUuZ_d3t5VGqMztDN7B84p5KuQdi2ZzfY0mrf6TUbqEEiQbtdI5i9x-Q0LX8JcbhGpZMwh4W_cvXz_IX-wj_c0DUPFrlRP3-JzrnwNG5cqzqxrM0voYLPOWVtcRCgQ78bNCPwRLUQxiZY_UwljVStrza_zGnRkGKJdo8"/>
 <span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">CaosNails</span>
 </a>
 <nav class="hidden md:flex items-center gap-6">
-<a class="font-button text-button uppercase text-primary dark:text-primary-fixed-dim border-b-2 border-primary pb-1" href="#inicio">Inicio</a>
+<a class="font-button text-button uppercase text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#inicio">Inicio</a>
 <a class="font-button text-button uppercase text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#servicios">Servicios</a>
 <a class="font-button text-button uppercase text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#sobre-nosotros">Sobre nosotros</a>
 <a class="font-button text-button uppercase text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#portafolio">Portafolio</a>
@@ -121,31 +128,205 @@
 <a class="font-button text-button uppercase text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#ubicacion">Ubicación</a>
 </nav>
 <div class="flex items-center gap-4">
-<button class="hidden md:flex items-center gap-2 bg-primary text-on-primary font-button text-button uppercase px-6 py-3 rounded-DEFAULT hover:-translate-y-0.5 transition-transform duration-300 shadow-sm">
+<a class="hidden md:flex items-center gap-2 bg-primary text-on-primary font-button text-button uppercase px-6 py-3 rounded-DEFAULT hover:-translate-y-0.5 transition-transform duration-300 shadow-sm" href="#" target="_blank" rel="noopener" data-booksy-link>
                     Reservar cita
-                </button>
-<a class="text-primary hover:opacity-80 transition-opacity" href="#">
+                </a>
+<a class="text-primary hover:opacity-80 transition-opacity" href="tel:+34658439547" aria-label="Llamar a CaosNails">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
 </a>
 </div>
 </div>
 </header>
+
 <!-- HERO SECTION -->
 <section class="relative pt-32 pb-section-padding min-h-[90vh] flex items-center bg-surface-container-low" id="inicio">
 <div class="absolute inset-0 z-0">
-<div class="w-full h-full bg-cover bg-center" data-alt="A highly detailed, serene minimalist photograph of a luxury high-end nail spa environment. The scene focuses on a pristine marble surface with neatly arranged professional manicure tools and an elegant floral arrangement. High-key soft white lighting creates a bright, modern aesthetic, complemented by subtle soft turquoise accents and delicate beige shadows. The mood is calming, clinical, and impeccably clean, capturing the essence of a premium beauty space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZEHHjPomtmE9SXQLS-wSh5C9auXro6xx_ic6gOnQroAU0oBla_SM57H9-IBOYSQgD8qXvH-1U_uBWt328JcQoSNktG69na5dEhvf7rHKCFq4xwEfTZhcnHk719FwEbPzccL_Lgn4LgsdJEa1BRhZfyqMbAe04qOQJMIm2WuX3Xl6hxrK-JZLmb4VblO8i7betCb1SE4ShsmYLdJfAiFrPWa1Cjfbp3lst4aON5l-3TRxLtors3G8')"></div>
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZEHHjPomtmE9SXQLS-wSh5C9auXro6xx_ic6gOnQroAU0oBla_SM57H9-IBOYSQgD8qXvH-1U_uBWt328JcQoSNktG69na5dEhvf7rHKCFq4xwEfTZhcnHk719FwEbPzccL_Lgn4LgsdJEa1BRhZfyqMbAe04qOQJMIm2WuX3Xl6hxrK-JZLmb4VblO8i7betCb1SE4ShsmYLdJfAiFrPWa1Cjfbp3lst4aON5l-3TRxLtors3G8')"></div>
 <div class="absolute inset-0 bg-background/70 backdrop-blur-[2px]"></div>
 </div>
 <div class="relative z-10 w-full max-w-container-max mx-auto px-8 text-center md:text-left flex flex-col md:flex-row items-center gap-stack-lg">
 <div class="md:w-1/2 flex flex-col gap-stack-md">
 <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background">Precisión y Cuidado en Cada Detalle</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Tu espacio de relax y belleza en Carmona.</p>
-<div class="pt-4">
-<button class="bg-primary text-on-primary font-button text-button uppercase px-8 py-4 rounded-DEFAULT hover:-translate-y-1 transition-transform duration-300 shadow-md">Reservar cita ahora</button>
+<div class="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
+<a class="bg-primary text-on-primary font-button text-button uppercase px-8 py-4 rounded-DEFAULT hover:-translate-y-1 transition-transform duration-300 shadow-md" href="#" target="_blank" rel="noopener" data-booksy-link>Reservar cita ahora</a>
+<a class="flex items-center gap-2 bg-surface-container-lowest text-primary border border-primary/30 font-button text-button uppercase px-8 py-4 rounded-DEFAULT hover:-translate-y-1 transition-transform duration-300" href="https://wa.me/34658439547?text=Hola%20CaosNails%2C%20quiero%20pedir%20una%20cita" target="_blank" rel="noopener">
+<span class="material-symbols-outlined" style="font-size:20px">chat</span> WhatsApp
+</a>
 </div>
 </div>
 </div>
 </section>
+
+<!-- SERVICIOS -->
+<section class="py-section-padding max-w-container-max mx-auto px-8" id="servicios">
+<div class="text-center max-w-2xl mx-auto mb-stack-lg">
+<span class="font-label-caps text-label-caps text-primary">Nuestra carta</span>
+<h2 class="font-headline-md text-headline-md md:text-display-lg-mobile text-on-background mt-2">Servicios</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Precios orientativos. Puedes reservar directamente cualquier servicio desde nuestro perfil de Booksy.</p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-stack-lg">
+
+<!-- Uñas -->
+<div class="bg-surface-container-lowest rounded-lg ambient-shadow p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">💅 Uñas</h3>
+<div class="flex flex-col divide-y divide-secondary/10">
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Nivelación con gel básicas</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">24,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Nivelación con gel elaboradas</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 15m</p></div><p class="font-button text-button text-primary">24,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Primera puesta acrílico S/M · diseño básico</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">30,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Primera puesta acrílico S/M · diseño elaborado</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 20m</p></div><p class="font-button text-button text-primary">32,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Primera puesta acrílico L/XL · diseño básico</p><p class="font-label-caps text-label-caps text-on-surface-variant">2h</p></div><p class="font-button text-button text-primary">45,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Primera puesta acrílico L/XL · diseño elaborado</p><p class="font-label-caps text-label-caps text-on-surface-variant">2h 30m</p></div><p class="font-button text-button text-primary">50,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Relleno acrílico básico</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">27,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Relleno acrílico elaborado</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 20m</p></div><p class="font-button text-button text-primary">28,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Manicura rusa</p><p class="font-label-caps text-label-caps text-on-surface-variant">30m</p></div><p class="font-button text-button text-primary">15,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Gemas dentales</p><p class="font-label-caps text-label-caps text-on-surface-variant">25m</p></div><p class="font-button text-button text-primary">desde 30,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Retirada de acrílico</p><p class="font-label-caps text-label-caps text-on-surface-variant">25m</p></div><p class="font-button text-button text-primary">10,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Retirada de gel</p><p class="font-label-caps text-label-caps text-on-surface-variant">20m</p></div><p class="font-button text-button text-primary">8,00 €</p></div>
+</div>
+</div>
+
+<!-- Pedicura + Extras -->
+<div class="flex flex-col gap-stack-lg">
+<div class="bg-surface-container-lowest rounded-lg ambient-shadow p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">🦶 Pedicura</h3>
+<div class="flex flex-col divide-y divide-secondary/10">
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Pedicura · diseño francesa</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 10m</p></div><p class="font-button text-button text-primary">32,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Pedicura · color liso</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 10m</p></div><p class="font-button text-button text-primary">30,00 €</p></div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-lg ambient-shadow p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">✨ Extras</h3>
+<div class="flex flex-col divide-y divide-secondary/10">
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Tratamiento VIP hidratación</p><p class="font-label-caps text-label-caps text-on-surface-variant">20m</p></div><p class="font-button text-button text-primary">5,00 €</p></div>
+</div>
+</div>
+</div>
+
+<!-- Cejas y pestañas -->
+<div class="bg-surface-container-lowest rounded-lg ambient-shadow p-8 md:col-span-2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">👁️ Cejas y pestañas</h3>
+<div class="grid md:grid-cols-2 gap-x-8">
+<div class="flex flex-col divide-y divide-secondary/10">
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Depilación cejas</p><p class="font-label-caps text-label-caps text-on-surface-variant">20m</p></div><p class="font-button text-button text-primary">7,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Depilación bigote</p><p class="font-label-caps text-label-caps text-on-surface-variant">20m</p></div><p class="font-button text-button text-primary">5,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Pack bigote y cejas</p><p class="font-label-caps text-label-caps text-on-surface-variant">35m</p></div><p class="font-button text-button text-primary">10,00 €</p></div>
+</div>
+<div class="flex flex-col divide-y divide-secondary/10">
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Laminado de cejas</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">30,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Lifting de pestañas</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">30,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Lifting de pestañas y tinte</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h</p></div><p class="font-button text-button text-primary">35,00 €</p></div>
+<div class="service-row flex justify-between items-center py-3"><div><p class="font-body-md text-body-md text-on-background">Pack lifting pestañas + laminado cejas y tinte</p><p class="font-label-caps text-label-caps text-on-surface-variant">1h 20m</p></div><p class="font-button text-button text-primary">55,00 €</p></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="text-center mt-stack-lg">
+<a class="inline-block bg-primary text-on-primary font-button text-button uppercase px-8 py-4 rounded-DEFAULT hover:-translate-y-1 transition-transform duration-300 shadow-md" href="#" target="_blank" rel="noopener" data-booksy-link>Ver todos los servicios y reservar</a>
+</div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section class="py-section-padding bg-surface-container-low" id="sobre-nosotros">
+<div class="max-w-container-max mx-auto px-8 grid md:grid-cols-2 gap-stack-lg items-center">
+<div class="order-2 md:order-1 flex flex-col gap-stack-sm">
+<span class="font-label-caps text-label-caps text-primary">Sobre nosotros</span>
+<h2 class="font-headline-md text-headline-md md:text-display-lg-mobile text-on-background">Hola, soy Sara</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+Tengo 21 años y soy la persona detrás de CaosNails. Me apasiona la manicura y el cuidado de las uñas, y siempre estoy aprendiendo e innovando para ofrecerte las últimas técnicas y diseños.
+</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+En CaosNails cuido cada detalle para que tu experiencia sea relajante, cercana y con un resultado impecable. Te espero en Carmona para cuidar de tus manos, pies, cejas y pestañas.
+</p>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Trabajo realizado por Sara en CaosNails" class="rounded-lg ambient-shadow w-full h-[420px] object-cover" src="images/portafolio-7.jpg"/>
+</div>
+</div>
+</section>
+
+<!-- PORTAFOLIO -->
+<section class="py-section-padding max-w-container-max mx-auto px-8" id="portafolio">
+<div class="text-center max-w-2xl mx-auto mb-stack-lg">
+<span class="font-label-caps text-label-caps text-primary">Nuestro trabajo</span>
+<h2 class="font-headline-md text-headline-md md:text-display-lg-mobile text-on-background mt-2">Portafolio</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Algunos de nuestros trabajos más recientes.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<img alt="Trabajo de uñas CaosNails 1" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-1.jpg"/>
+<img alt="Trabajo de uñas CaosNails 2" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-2.jpg"/>
+<img alt="Trabajo de uñas CaosNails 3" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-3.jpg"/>
+<img alt="Trabajo de uñas CaosNails 4" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-4.jpg"/>
+<img alt="Trabajo de uñas CaosNails 5" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-5.jpg"/>
+<img alt="Trabajo de uñas CaosNails 6" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-6.jpg"/>
+<img alt="Trabajo de cejas y pestañas CaosNails" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-7.jpg"/>
+<img alt="Trabajo de uñas CaosNails 8" class="rounded-lg ambient-shadow w-full h-64 object-cover hover:scale-[1.02] transition-transform duration-300" src="images/portafolio-8.jpg"/>
+</div>
+</section>
+
+<!-- RESEÑAS -->
+<section class="py-section-padding bg-surface-container-low" id="resenas">
+<div class="max-w-container-max mx-auto px-8 text-center flex flex-col items-center gap-stack-sm">
+<span class="font-label-caps text-label-caps text-primary">Opiniones</span>
+<h2 class="font-headline-md text-headline-md md:text-display-lg-mobile text-on-background">Reseñas</h2>
+<div class="flex items-center gap-1 mt-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-on-background">5.0 sobre 5</p>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Nuestras clientas nos valoran con la puntuación máxima en Booksy. Consulta todas las opiniones reales o déjanos la tuya después de tu cita.</p>
+<a class="inline-block bg-primary text-on-primary font-button text-button uppercase px-8 py-4 rounded-DEFAULT hover:-translate-y-1 transition-transform duration-300 shadow-md mt-2" href="#" target="_blank" rel="noopener" data-booksy-link>Ver reseñas en Booksy</a>
+</div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="py-section-padding max-w-container-max mx-auto px-8" id="ubicacion">
+<div class="text-center max-w-2xl mx-auto mb-stack-lg">
+<span class="font-label-caps text-label-caps text-primary">Dónde estamos</span>
+<h2 class="font-headline-md text-headline-md md:text-display-lg-mobile text-on-background mt-2">Ubicación</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-stack-lg items-stretch">
+<div class="rounded-lg overflow-hidden ambient-shadow min-h-[320px]">
+<iframe
+  src="https://www.google.com/maps?q=Calle+Malva+23,+41410+Carmona,+Sevilla&output=embed"
+  width="100%" height="100%" style="border:0; min-height:320px;" allowfullscreen="" loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade" title="Ubicación de CaosNails en Carmona">
+</iframe>
+</div>
+<div class="bg-surface-container-lowest rounded-lg ambient-shadow p-8 flex flex-col gap-stack-md justify-center">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-button text-button uppercase text-on-background">Dirección</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Calle Malva, 23, 41410 Carmona, Sevilla</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<p class="font-button text-button uppercase text-on-background">Teléfono</p>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary" href="tel:+34658439547">658 43 95 47</a>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="font-button text-button uppercase text-on-background">Horario</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Lunes - Viernes: 10:00 - 20:00</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Sábado: 10:00 - 14:00</p>
+</div>
+</div>
+<a class="mt-2 inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-button text-button uppercase px-6 py-3 rounded-DEFAULT hover:-translate-y-0.5 transition-transform duration-300 shadow-sm" href="https://www.google.com/maps?q=Calle+Malva+23,+41410+Carmona,+Sevilla" target="_blank" rel="noopener">Cómo llegar</a>
+</div>
+</div>
+</section>
+
 <!-- FOOTER -->
 <footer class="w-full rounded-t-xl border-t border-secondary/10 bg-surface-container dark:bg-surface-container-highest mt-section-padding">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg px-8 py-section-padding max-w-container-max mx-auto">
@@ -155,14 +336,14 @@
 </div>
 <div class="flex flex-col gap-4">
 <span class="font-label-caps text-label-caps text-on-background">Enlaces</span>
-<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#">Privacidad</a>
-<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#">Términos</a>
-<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#">Contacto</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#servicios">Servicios</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#portafolio">Portafolio</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all" href="#ubicacion">Ubicación</a>
 </div>
 <div class="flex flex-col gap-4">
 <span class="font-label-caps text-label-caps text-on-background">Contacto</span>
-<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">Calle Ficticia 123, Carmona, Sevilla</p>
-<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">+34 123 456 789</p>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">Calle Malva, 23, Carmona, Sevilla</p>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary" href="tel:+34658439547">658 43 95 47</a>
 </div>
 <div class="flex flex-col gap-4">
 <span class="font-label-caps text-label-caps text-on-background">Horario</span>
@@ -171,14 +352,24 @@
 </div>
 </div>
 <div class="border-t border-secondary/10 px-8 py-6 text-center">
-<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">© 2024 CaosNails. Todos los derechos reservados.</p>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">© 2026 CaosNails. Todos los derechos reservados.</p>
 </div>
 </footer>
+
 <!-- BOTTOM NAV BAR (WhatsApp) -->
 <div class="fixed bottom-8 right-8 z-50">
-<a class="flex items-center justify-center bg-primary text-on-primary rounded-full p-4 shadow-xl hover:scale-110 active:scale-95 transition-transform duration-300 group relative" href="#">
+<a class="flex items-center justify-center bg-primary text-on-primary rounded-full p-4 shadow-xl hover:scale-110 active:scale-95 transition-transform duration-300 group relative" href="https://wa.me/34658439547?text=Hola%20CaosNails%2C%20quiero%20pedir%20una%20cita" target="_blank" rel="noopener">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
 <span class="absolute right-full mr-4 bg-surface px-3 py-1 rounded-DEFAULT text-primary font-label-caps text-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-sm border border-secondary/10">WhatsApp</span>
 </a>
 </div>
-</body></html>
+
+<script>
+    // Cuando tengas el enlace real de Booksy, pégalo aquí entre comillas:
+    var BOOKSY_URL = "https://booksy.com/es-es/74757_caosnails_salon-de-unas_29795_carmona";
+    document.querySelectorAll('[data-booksy-link]').forEach(function(el){
+        el.setAttribute('href', BOOKSY_URL);
+    });
+</script>
+</body>
+</html>
